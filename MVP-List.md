@@ -50,7 +50,7 @@ Have a page for each account.
 * If you are signed in, you can navigate to your profile page.
 
 
-# # Bonus
+## Bonus
 
 ## Save/like
 
