@@ -49,8 +49,9 @@
 | est_payment | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-*index on user_id, references: users
-*belongs_to: user 
+
+* index on user_id, references: users
+* belongs_to: user 
 
 ### Overviews
 
@@ -64,8 +65,12 @@
 | description    | string    | not null                       |
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
-*listing_id has index, foreign key, references listings
-*
+
+* listing_id has index, foreign key, references listings
+* views is an integer counting times listing page is visited
+* saves is amount of users who have saved listing
+* belongs_to: listing
+
 
 ### Facts and Features
 
@@ -83,3 +88,8 @@
 | lot         | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* listing_id has index, foreign_key, references listings
+* heating can be null
+* cooling can be null
+* belongs_to: listing
