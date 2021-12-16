@@ -1,6 +1,6 @@
-Database Schema
+## Database Schema
 
-users
+### users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -11,3 +11,20 @@ users
 | password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+### Facts and Features
+
+| Column name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | primary key, not null, unique  |
+| listing_id  | integer   | foreign key, not null, indexed |
+| type        | string    | not null                       |
+| bedrooms    | integer   | not null                       |
+| bathrooms   | integer   | not null                       |
+| year_built  | integer   | not null                       |
+| heating     | string    |                                |
+| cooling     | string    |                                |
+| parking     | string    | not null                       |
+| lot         | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
