@@ -11,6 +11,7 @@
 | password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
 *index on username, unique: true
 *index on email, unique: true
 *has_many: listings
