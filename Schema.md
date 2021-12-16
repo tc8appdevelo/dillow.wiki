@@ -17,6 +17,8 @@
 * has_many: listings
 * has_many: saves
 
+***
+
 ### Saves
 
 | Column name | Data Type | Details                        |
@@ -34,6 +36,7 @@
 * belongs_to: user
 * belongs_to: listing
 
+***
 
 ### Listings
 
@@ -53,6 +56,8 @@
 * index on user_id, references: users
 * belongs_to: user 
 
+***
+
 ### Overviews
 
 | Column name    | Data Type | Details                        |
@@ -71,6 +76,7 @@
 * saves is amount of users who have saved listing
 * belongs_to: listing
 
+***
 
 ### Facts and Features
 
