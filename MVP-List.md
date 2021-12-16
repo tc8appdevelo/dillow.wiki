@@ -47,7 +47,7 @@ Dillow is a clone of Zillow, an online real estate marketplace.
 
 ## Bonus
 
-## User Page (1 day)
+## User Page
 
 * Have a page for each account.
 * If you are signed in, you can navigate to your profile page.
