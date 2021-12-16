@@ -96,6 +96,4 @@
 | updated_at  | datetime  | not null                       |
 
 * listing_id has index, foreign_key, references listings
-* heating can be null
-* cooling can be null
 * belongs_to: listing
