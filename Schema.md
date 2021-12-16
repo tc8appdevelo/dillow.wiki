@@ -28,10 +28,11 @@
 | note        | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-*index on user_id, foreign_key, references users
-*index on listing_id, foreign_key, references listings
-*belongs_to: user
-*belongs_to: listing
+
+* index on user_id, foreign_key, references users
+* index on listing_id, foreign_key, references listings
+* belongs_to: user
+* belongs_to: listing
 
 
 ### Listings
