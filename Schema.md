@@ -11,6 +11,27 @@
 | password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+*index on username, unique: true
+*index on email, unique: true
+*has_many: listings
+*has_many: saves
+
+### Saves
+
+| Column name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | primary key, not null, unique  |
+| user_id     | integer   | foreign key, not null, indexed |
+| listing_id  | integer   | foreign key, not null, indexed |
+| views       | integer   | not null                       |
+| note        | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+*index on user_id, foreign_key, references users
+*index on listing_id, foreign_key, references listings
+*belongs_to: user
+*belongs_to: listing
+
 
 ### Listings
 
@@ -26,6 +47,8 @@
 | est_payment | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+*index on user_id, references: users
+*belongs_to: user 
 
 ### Overviews
 
@@ -39,6 +62,8 @@
 | description    | string    | not null                       |
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
+*listing_id has index, foreign key, references listings
+*
 
 ### Facts and Features
 
