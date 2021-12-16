@@ -20,10 +20,10 @@ Dillow is a clone of Zillow, an online real estate marketplace.
 * A listing should have information such as price, address, etc.
 * A listing should include pictures.
 * CRUD:
-     Create listings: Users who are logged in can create new listings.
-     Edit listings: Users can edit listings they've created.
-     Delete listings: Users can delete their listings.
-     Show listings: Listings meeting search criteria are shown.
+* Create listings: Users who are logged in can create new listings.
+* Edit listings: Users can edit listings they've created.
+* Delete listings: Users can delete their listings.
+* Show listings: Listings meeting search criteria are shown.
 
 ## 4. Map (2 days)
 
