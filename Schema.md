@@ -27,6 +27,19 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+### Overviews
+
+| Column name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | primary key, not null, unique  |
+| listing_id     | integer   | foreign key, not null, indexed |
+| time_on_dillow | integer   | not null                       |
+| views          | integer   | not null                       |
+| saves          | integer   | not null                       |
+| description    | string    | not null                       |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
+
 ### Facts and Features
 
 | Column name | Data Type | Details                        |
