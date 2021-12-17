@@ -20,3 +20,4 @@
 * GET /users/:id/listings - users houses listed
 * POST /users/:id/listing - create new listing
 * PATCH /users/:id/listing - edit listing
+* DELETE /users/:id/listing - delete listing
