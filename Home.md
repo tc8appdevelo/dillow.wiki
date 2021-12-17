@@ -2,4 +2,4 @@ Welcome to the dillow wiki!
 
 * [MVP List](https://github.com/tc8appdevelo/dillow/wiki/MVP-List)
 * [Schema](https://github.com/tc8appdevelo/dillow/wiki/Schema)
-* [Routes](https://github.com/tc8appdevelo/dillow/wiki/Routes)
+* [Backend Routes](https://github.com/tc8appdevelo/dillow/wiki/Backend-Routes)
