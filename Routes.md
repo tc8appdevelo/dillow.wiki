@@ -13,11 +13,11 @@
 
 * GET /listings - listings of homes
 * GET /listings/:id - listing of a home
+* POST /api/listings - create new listing
+* PATCH /api/listings/:id - edit listing
+* DELETE /api/listings/:id - delete listing
 
 ## Users
 
-* GET /users/:id - profile page
-* GET /users/:id/listings - users houses listed
-* POST /users/:id/listing - create new listing
-* PATCH /users/:id/listing - edit listing
-* DELETE /users/:id/listing - delete listing
+* GET /api/users/:id - profile page
+* POST /api/users - create account
