@@ -1,11 +1,10 @@
 ## /
 * Splash Page
 
-## /buy
-* Main page that shows homes in certain area/zip code
 
-## /buy/:homeId
-* Shows page of specific listing
+* /buy Main page that shows homes in certain area/zip code
+
+* /buy/:homeId Shows page of specific listing
 
 ## /rent
 * Same structure as /buy page but shows homes for rent
