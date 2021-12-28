@@ -62,14 +62,14 @@
 
 | Column name    | Data Type | Details                        |
 |----------------|-----------|--------------------------------|
-| id             | integer   | primary key, not null,         |
-| listing_id     | integer   | foreign key, not null, indexed |
-| time_on_dillow | integer   | not null                       |
-| views          | integer   | not null                       |
-| saves          | integer   | not null                       |
-| description    | string    | not null                       |
-| created_at     | datetime  | not null                       |
-| updated_at     | datetime  | not null                       |
+| ```id```             | integer   | primary key, not null,         |
+| ```listing_id```     | integer   | foreign key, not null, indexed |
+| ```time_on_dillow``` | integer   | not null                       |
+| ```views```          | integer   | not null                       |
+| ```saves```          | integer   | not null                       |
+| ```description```    | string    | not null                       |
+| ```created_at```     | datetime  | not null                       |
+| ```updated_at```     | datetime  | not null                       |
 
 * listing_id has index, foreign key, references listings
 * views is an integer counting times listing page is visited
