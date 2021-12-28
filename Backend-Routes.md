@@ -10,5 +10,10 @@
 
 ## Users
 
-* GET /api/users/:id - profile page
-* POST /api/users - create account
+* ```GET /api/users/:id``` - profile page
+* ```POST /api/users``` - create account
+
+## Session
+
+* ```POST /api/session``` - log in
+* ```DELETE /api/session``` - log out
