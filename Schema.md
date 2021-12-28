@@ -42,16 +42,16 @@
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | primary key, not null,         |
-| user_id     | integer   | foreign key, not null, indexed |
-| price       | integer   | not null                       |
-| state       | string    | not null                       |
-| city        | string    | not null                       |
-| zip_code    | integer   | not null                       |
-| address     | string    | not null                       |
-| est_payment | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| ```id```          | integer   | primary key, not null,         |
+| ```user_id```     | integer   | foreign key, not null, indexed |
+| ```price```       | integer   | not null                       |
+| ```state```       | string    | not null                       |
+| ```city```        | string    | not null                       |
+| ```zip_code```    | integer   | not null                       |
+| ```address```     | string    | not null                       |
+| ```est_payment``` | integer   | not null                       |
+| ```created_at```  | datetime  | not null                       |
+| ```updated_at```  | datetime  | not null                       |
 
 * index on user_id, references: users
 * belongs_to: user 
