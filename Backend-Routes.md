@@ -2,11 +2,11 @@
 
 ## Listings
 
-* GET /listings - listings of homes
-* GET /listings/:id - listing of a home
-* POST /api/listings - create new listing
-* PATCH /api/listings/:id - edit listing
-* DELETE /api/listings/:id - delete listing
+* ```GET /listings``` - listings of homes
+* ```GET /listings/:id``` - listing of a home
+* ```POST /api/listings``` - create new listing
+* ```PATCH /api/listings/:id``` - edit listing
+* ```DELETE /api/listings/:id``` - delete listing
 
 ## Users
 
