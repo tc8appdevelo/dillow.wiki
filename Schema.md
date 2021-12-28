@@ -12,8 +12,8 @@
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
 
-* index on ```username```, ```unique: true```
-* index on email, unique: true
+* index on ```username```, unique: true
+* index on ```email```, unique: true
 * has_many: listings
 * has_many: saves
 
@@ -31,8 +31,8 @@
 | ```created_at```  | datetime  | not null                       |
 | ```updated_at```  | datetime  | not null                       |
 
-* index on user_id, foreign_key, references users
-* index on listing_id, foreign_key, references listings
+* index on ```user_id```, foreign_key, references ```users```
+* index on ```listing_id```, foreign_key, references ```listings```
 * belongs_to: user
 * belongs_to: listing
 
@@ -71,7 +71,7 @@
 | ```created_at```     | datetime  | not null                       |
 | ```updated_at```     | datetime  | not null                       |
 
-* ```listing_id``` has index, foreign key, references ```listings```
+* ```listing_id``` has index, foreign_key, references ```listings```
 * ```views``` is an integer counting times listing page is visited
 * ```saves``` is amount of ```users``` who have saved listing
 * belongs_to: listing
@@ -96,4 +96,4 @@
 | ```updated_at```  | datetime  | not null                       |
 
 * ```listing_id``` has index, foreign_key, references: ```listings```
-* ```belongs_to: listing```
+* belongs_to: listing
