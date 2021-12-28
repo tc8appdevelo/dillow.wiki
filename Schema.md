@@ -23,13 +23,13 @@
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | primary key, not null,         |
-| user_id     | integer   | foreign key, not null, indexed |
-| listing_id  | integer   | foreign key, not null, indexed |
-| views       | integer   | not null                       |
-| note        | string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| ```id```          | integer   | primary key, not null,         |
+| ```user_id```     | integer   | foreign key, not null, indexed |
+| ```listing_id```  | integer   | foreign key, not null, indexed |
+| ```views```       | integer   | not null                       |
+| ```note```        | string    | not null                       |
+| ```created_at```  | datetime  | not null                       |
+| ```updated_at```  | datetime  | not null                       |
 
 * index on user_id, foreign_key, references users
 * index on listing_id, foreign_key, references listings
