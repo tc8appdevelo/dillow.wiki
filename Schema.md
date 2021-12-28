@@ -1,6 +1,6 @@
 ## Database Schema
 
-### Users
+### ```users```
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -19,7 +19,7 @@
 
 ***
 
-### Saves
+### ```saves```
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -38,7 +38,7 @@
 
 ***
 
-### Listings
+### ```listings```
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -58,7 +58,7 @@
 
 ***
 
-### Overviews
+### ```overviews```
 
 | Column name    | Data Type | Details                        |
 |----------------|-----------|--------------------------------|
@@ -78,7 +78,7 @@
 
 ***
 
-### Facts and Features
+### ```facts_and_features```
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
