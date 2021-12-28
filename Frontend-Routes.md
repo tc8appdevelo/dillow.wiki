@@ -1,24 +1,27 @@
-### /
+### ```/```
 * Splash Page
 
-### /buy
+### ```/buy```
 * Main page that shows homes in certain area/zip code
 
-### /buy/:homeId
+### ```/buy/:homeId```
 * Shows page of specific listing
 
-### /rent
+### ```/rent```
 * Same structure as /buy page but shows homes for rent
 
-### /rent/:homeId
+### ```/rent/:homeId```
 * Shows specific home for rents listing
 
-### /list
+### ```/list```
 * Create a new listing
 
-### /:userId
+### ```/:userId```
 * User profile page
 
-### /:userId/listings
+### ```/:userId/listings```
 * Signed in users listed homes
+
+### ```/:userId/saves```
+* Signed in users saved listings
 
