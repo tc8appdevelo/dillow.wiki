@@ -1,17 +1,17 @@
-# MVP List
+# ```MVP List```
 
 Dillow is a clone of Zillow, an online real estate marketplace.
 
-## 1. Hosting on Heroku (0.5 days)
+## ```1. Hosting on Heroku (0.5 days)```
 
-## 2. Splash/Authentication (2 days)
+## ```2. Splash/Authentication (2 days)```
 
 * Users can log in and log out.
 * Users can search based on certain criteria.
 * Users can search when logged out.
 * If the user is signed in, they can post a new listing.
 
-## 3. Listings (2 days)
+## ```3. Listings (2 days)```
 
 * Render current area with google maps.
 * Display listings within area to scroll through.
@@ -24,40 +24,40 @@ Dillow is a clone of Zillow, an online real estate marketplace.
 * Delete listings: Users can delete their listings.
 * Show listings: Listings meeting search criteria are shown.
 
-## 4. Map (2 days)
+## ```4. Map (2 days)```
 
 * Map shows pins for each house located in displayed area.
 * Map changes based on address or zip code entered.
 * Homes located in maps displayed area are in the list to the right.
 
-## 5. Booking/Touring (2 days)
+## ```5. Booking/Touring (2 days)```
 
 * User can book a tour of listing.
 * Allows user to request a certain date and time to tour listing.
 * Component that appears over current page.
 
-## 6. Search (2 days)
+## ```6. Search (2 days)```
 
 * Users can search for homes based on location.
 * Listings added by users show up on searches.
 
-## 7. Production README (0.5 days)
+## ```7. Production README (0.5 days)```
 
 ***
 
-## Bonus
+## ```Bonus```
 
-## User Page
+## ```User Page```
 
 * Have a page for each account.
 * If you are signed in, you can navigate to your profile page.
 
-## Save/like
+## ```Save/like```
 
 * When logged in, you can click the like/save button on a listing.
 * The listing will appear under saved in your profile.
 
-## Generate Content
+## ```Generate Content```
 
 * Find a way to randomize house listings for certain area.
 * Dynamic listings would make output of listings more predictable
