@@ -23,7 +23,7 @@
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | primary key, not null, unique  |
+| id          | integer   | primary key, not null,         |
 | user_id     | integer   | foreign key, not null, indexed |
 | listing_id  | integer   | foreign key, not null, indexed |
 | views       | integer   | not null                       |
@@ -42,7 +42,7 @@
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | primary key, not null, unique  |
+| id          | integer   | primary key, not null,         |
 | user_id     | integer   | foreign key, not null, indexed |
 | price       | integer   | not null                       |
 | state       | string    | not null                       |
@@ -62,7 +62,7 @@
 
 | Column name    | Data Type | Details                        |
 |----------------|-----------|--------------------------------|
-| id             | integer   | primary key, not null, unique  |
+| id             | integer   | primary key, not null,         |
 | listing_id     | integer   | foreign key, not null, indexed |
 | time_on_dillow | integer   | not null                       |
 | views          | integer   | not null                       |
@@ -82,7 +82,7 @@
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | primary key, not null, unique  |
+| id          | integer   | primary key, not null,         |
 | listing_id  | integer   | foreign key, not null, indexed |
 | type        | string    | not null                       |
 | bedrooms    | integer   | not null                       |
@@ -95,5 +95,5 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* listing_id has index, foreign_key, references listings
-* belongs_to: listing
+* ```listing_id``` has index, ```foreign_key```, references listings
+* ```belongs_to: listing```
