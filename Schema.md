@@ -53,7 +53,7 @@
 | ```created_at```  | datetime  | not null                       |
 | ```updated_at```  | datetime  | not null                       |
 
-* index on user_id, references: users
+* index on ```user_id```, references: ```users```
 * belongs_to: user 
 
 ***
@@ -71,9 +71,9 @@
 | ```created_at```     | datetime  | not null                       |
 | ```updated_at```     | datetime  | not null                       |
 
-* listing_id has index, foreign key, references listings
-* views is an integer counting times listing page is visited
-* saves is amount of users who have saved listing
+* ```listing_id``` has index, foreign key, references ```listings```
+* ```views``` is an integer counting times listing page is visited
+* ```saves``` is amount of ```users``` who have saved listing
 * belongs_to: listing
 
 ***
@@ -95,5 +95,5 @@
 | ```created_at```  | datetime  | not null                       |
 | ```updated_at```  | datetime  | not null                       |
 
-* ```listing_id``` has index, ```foreign_key```, references listings
+* ```listing_id``` has index, foreign_key, references: ```listings```
 * ```belongs_to: listing```
