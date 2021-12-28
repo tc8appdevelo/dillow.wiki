@@ -8,7 +8,7 @@
 
 ### ```/rent/:homeId``` - Shows specific home for rents listing
 
-### ```/list``` = Create a new listing
+### ```/list``` - Create a new listing
 
 ### ```/:userId``` - User profile page
 
