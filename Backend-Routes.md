@@ -1,5 +1,7 @@
 ## Backend Routes
 
+* ```GET / staticPagesController```
+
 ## Listings
 
 * ```GET /api/listings``` - listings of homes
