@@ -73,6 +73,7 @@
         errors: {
                login: ["Invalid Credentials"],
                search: ["Invalid zip code"]
+        }
         
     }
 
