@@ -26,6 +26,10 @@
                 bathrooms: 3,
                 year_built: 1994,
                 parking: "Two car garage."
+                time_on_dillow: 45,
+                views: 132,
+                saves: 33,
+                description: "Best house in the city, great location."
             },
             2: {
                 id: 2,
@@ -40,26 +44,11 @@
                 bathrooms: 3,
                 year_built: 1978,
                 parking: "One car garage."
-            }
-        },
-        overviews: {
-            1: {
-                id: 1,
-                listing_id: 1,
                 time_on_dillow: 222,
                 views: 123,
                 saves: 11,
                 description: "Great house for first time buyers."
-            },
-            2: {
-                id: 2,
-                listing_id: 2,
-                time_on_dillow: 45,
-                views: 132,
-                saves: 33,
-                description: "Best house in the city, great location."
             }
-
         },
         saves: {
             1: {
