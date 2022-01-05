@@ -58,28 +58,13 @@
 | ```cooling```     | string    |                                |
 | ```parking```     | string    | not null                       |
 | ```lot```         | string    | not null                       |
+| ```time_on_dillow``` | integer   | not null                       |
+| ```views```          | integer   | not null                       |
+| ```saves```          | integer   | not null                       |
+| ```description```    | string    | not null                       |
 | ```created_at```  | datetime  | not null                       |
 | ```updated_at```  | datetime  | not null                       |
 
 * ```user_id```, references: ```users```, add_index
 * belongs_to: user 
 
-***
-
-### ```overviews```
-
-| Column name    | Data Type | Details                        |
-|----------------|-----------|--------------------------------|
-| ```id```             | integer   | primary key, not null,         |
-| ```listing_id```     | integer   | foreign key, not null, indexed |
-| ```time_on_dillow``` | integer   | not null                       |
-| ```views```          | integer   | not null                       |
-| ```saves```          | integer   | not null                       |
-| ```description```    | string    | not null                       |
-| ```created_at```     | datetime  | not null                       |
-| ```updated_at```     | datetime  | not null                       |
-
-* ```listing_id``` references: ```listings```, add_index
-* ```views``` is an integer counting times listing page is visited
-* ```saves``` is amount of ```users``` who have saved listing
-* belongs_to: listing
