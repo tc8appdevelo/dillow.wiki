@@ -65,7 +65,15 @@
                 views: 10,
                 note: "Really like this one except for the location."
             }
-        }
+        },
+        ui: {
+               loading: true/false,
+               modal: true/false
+        },
+        errors: {
+               login: ["Invalid Credentials"],
+               search: ["Invalid zip code"]
+        
     }
 
 
