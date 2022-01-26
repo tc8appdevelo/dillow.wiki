@@ -40,7 +40,7 @@ Dillow is a clone of Zillow, an online real estate marketplace.
 * When logged in, you can click the like/save button on a listing.
 * The listing will appear under saved in your profile.
 * If listing is saved/liked, there is a change in the appearance of its "save" button.
-* If save button is clicked a second time, the listing is un-saved and no longer appears on the profile saves list.
+* If save button is clicked a second time, the listing is un-saved and no longer appears on the user's saves list.
 
 ## 7. Production README (0.5 days)
 
