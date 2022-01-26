@@ -30,16 +30,15 @@ Dillow is a clone of Zillow, an online real estate marketplace.
 * Map changes based on address or zip code entered.
 * Homes located in maps displayed area are in the list to the right.
 
-## 5. Booking/Touring (2 days)
+## 5. User Page
 
-* User can book a tour of listing.
-* Allows user to request a certain date and time to tour listing.
-* Component that appears over current page.
+* Have a page for each account.
+* If you are signed in, you can navigate to your profile page.
 
-## 6. Search (2 days)
+## 6. Save/like
 
-* Users can search for homes based on location.
-* Listings added by users show up on searches.
+* When logged in, you can click the like/save button on a listing.
+* The listing will appear under saved in your profile.
 
 ## 7. Production README (0.5 days)
 
@@ -47,15 +46,16 @@ Dillow is a clone of Zillow, an online real estate marketplace.
 
 ## Bonus
 
-## User Page
+## Booking/Touring (2 days)
 
-* Have a page for each account.
-* If you are signed in, you can navigate to your profile page.
+* User can book a tour of listing.
+* Allows user to request a certain date and time to tour listing.
+* Component that appears over current page.
 
-## Save/like
+## Search (2 days)
 
-* When logged in, you can click the like/save button on a listing.
-* The listing will appear under saved in your profile.
+* Users can search for homes based on location.
+* Listings added by users show up on searches.
 
 ## Generate Content
 
